@@ -64,4 +64,4 @@ We may update our Privacy Policy from time to time. Any changes will be posted o
 
 If you have any questions or suggestions regarding this Privacy Policy, please contact us at:  
 **Email:** support@revline.app  
-**Website:** https://revline.app  
+**Website:** https://uwaisbaig.github.io/revline-privacy/  

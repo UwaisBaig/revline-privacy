@@ -1,67 +1,109 @@
-# Privacy Policy for Revline
+# Privacy Policy for Revline: Car Health Tracker
 
-**Effective Date:** August 20, 2026  
-**Last Updated:** August 20, 2026  
+**Effective date:** December 5, 2026  
+**Last updated:** December 5, 2026
 
-Revline ("we", "our", or "us") provides the Revline mobile application (the "App"), a car health and maintenance companion designed to help vehicle owners track scheduled services and vehicle health.
+M. Uwais Baig ("we", "our", or "us") built **Revline: Car Health Tracker** (the "App") as an offline-first vehicle maintenance companion. This Privacy Policy explains plainly what stays on your device and what is processed by Google AdMob when you choose to watch an ad.
 
-This Privacy Policy explains how information is handled when you use the App.
-
----
-
-### 1. Information Collection and Storage
-
-**Revline is an offline-first, local-storage application.**
-
-- **Vehicle & Maintenance Data:** All vehicle profiles, nickname information, odometer readings, service dates, costs, and maintenance logs you enter are stored locally on your device using encrypted/local Hive database storage.
-- **No Remote Servers or Databases:** We do not operate remote user databases, account servers, or analytics backends that collect or transmit your vehicle data.
-- **No Personal Identifiable Information (PII):** We do not require you to create an account, register an email address, or provide personal identity details to use Revline.
+> **In short:** Your garage data — vehicles, mileage, service history, fuel logs, expenses, receipt photos, and Vault documents — never leaves your phone unless you explicitly export or share it. The App includes optional Google AdMob rewarded ads, which may collect device and advertising identifiers as described below.
 
 ---
 
-### 2. Device Permissions
+## 1. Offline-First Local Storage
 
-The App may request the following device permissions solely to provide its core features:
-- **Notifications (`POST_NOTIFICATIONS`):** Used strictly to deliver local, on-device maintenance reminders in your vehicle mascot's voice when scheduled services approach their due dates or mileage intervals. No notifications or tokens are sent to external servers.
+Revline works without accounts or cloud syncing. We do not operate backend servers that receive, collect, or store your vehicle records.
 
----
-
-### 3. In-App Purchases & Monetization
-
-- If you choose to unlock Revline Pro, in-app purchases and payment transactions are processed securely through Google Play Billing (Google Play In-App Purchases).
-- Revline does not collect, process, or store credit card numbers or payment credentials. All billing data is governed by Google Play's Terms of Service and Privacy Policy.
+- **Stored only on your device:** Vehicle profiles (make, model, year, nickname, plate, VIN, tire info), odometer readings, maintenance items and intervals, service logs, fuel and EV charging entries, car expenses, receipt photos, pre-trip checklists, and Document Vault attachments are stored locally in the App's private database and local file storage.
+- **No user accounts:** You do not need an email address, phone number, or login to use Revline.
 
 ---
 
-### 4. Third-Party Services and Links
+## 2. Backups & Exports
 
-- **Google Fonts:** Used to render typography within the application.
-- **Third-Party Links:** The App does not contain third-party tracking SDKs or behavioral ad networks.
+You can create full-garage JSON backups (including attachments), CSV service exports, branded PDF service reports, and shareable vehicle health summary cards directly on your device.
 
----
-
-### 5. Data Retention & Deletion
-
-- Because all data is stored exclusively on your device, you maintain full control over your data.
-- You can export your full maintenance history at any time using the **Export Service Records (CSV)** feature in the App.
-- You can permanently delete all stored vehicle and maintenance data by tapping **Reset Demo Data** in the Settings menu, or by clearing the App's storage / uninstalling the App from your device settings.
+These files are generated locally and are only shared or saved outside the App where you explicitly choose using Android's system share sheet.
 
 ---
 
-### 6. Children's Privacy
+## 3. Advertising (Google AdMob)
 
-Revline is not directed to children under the age of 13, and we do not knowingly collect personal information from children.
+Revline uses **Google AdMob** to display optional rewarded video ads — specifically, to permanently unlock unlimited vehicles in your garage (after your free vehicle) and an optional "Support the developer" ad in Settings.
+
+When ads are loaded or shown, Google AdMob and its advertising partners may collect and use data to serve, personalize, and measure ads and to help prevent fraud and abuse, including:
+
+- **Android Advertising ID** and other app/device identifiers
+- **IP address** (which may be used to estimate general/approximate location)
+- **Device and app information** (such as device model, OS version, app version, and crash/diagnostic signals)
+- **Ad interaction data** (such as ad impressions, clicks, and rewarded-ad completion events)
+
+To learn more about how Google handles this information, see:
+
+- [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+
+**Your ad controls:** You can reset or delete your Android Advertising ID or opt out of personalized advertising at any time by opening **Android Settings → Privacy → Ads** (or **Settings → Google → Ads** on some Android devices).
 
 ---
 
-### 7. Changes to This Privacy Policy
+## 4. Consent for Users in the EEA, UK & Switzerland
 
-We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated Effective Date.
+For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, a Google User Messaging Platform (UMP) consent form is presented where required so you can choose whether to allow personalized ads or manage partner consent. You can review or change your consent choice later in the App or via your Android Ads settings.
 
 ---
 
-### 8. Contact Us
+## 5. App Permissions
 
-If you have any questions or suggestions regarding this Privacy Policy, please contact us at:  
-**Email:** support@revline.app  
-**Website:** https://uwaisbaig.github.io/revline-privacy/  
+Revline only requests permissions and system access needed for features you use:
+
+- **Notifications & Vibration (`POST_NOTIFICATIONS`, `VIBRATE`) & Boot Receiver (`RECEIVE_BOOT_COMPLETED`):** Used only to display local maintenance and document-expiry reminders on your device and reschedule them after a phone reboot.
+- **Camera, Photos & Files (via Android system pickers):** Requested only when you choose to take a photo of a receipt, select a photo/PDF for a service entry, expense, or Document Vault item, or import a JSON backup file.
+- **Biometrics / Device Lock (`USE_BIOMETRIC`):** Used only if you enable the optional Document Vault lock so you can unlock sensitive vehicle documents with your device fingerprint, face unlock, or screen lock. Android handles biometric verification directly; Revline never receives or stores biometric data.
+- **Internet & Network State (`INTERNET`, `ACCESS_NETWORK_STATE`):** Used to load Google AdMob rewarded ads and open external web links you tap (such as this Privacy Policy). Your garage data is not transmitted over the network.
+
+---
+
+## 6. Local Notifications
+
+All service due reminders, predicted interval reminders, and document expiry alerts are scheduled locally on your device. No notification tokens, schedules, or vehicle details are sent to any server.
+
+---
+
+## 7. Children's Privacy
+
+Revline is not directed to children under 13 (or under 16 where applicable under local law), and we do not knowingly collect personal information from children.
+
+---
+
+## 8. Data Retention & Deletion
+
+Your vehicle records, logs, backups stored inside the app, and attached photos/documents stay on your device for as long as you keep them. You can remove data at any time by:
+
+- Deleting individual entries, vehicles, or documents inside the App;
+- Using **Erase all garage data** in **More → Data** inside the App; or
+- Clearing App storage in Android Settings or uninstalling Revline.
+
+Because we do not receive or hold copies of your garage data on our own servers, we cannot access, recover, or remotely delete it for you.
+
+---
+
+## 9. Security
+
+Your data resides inside Android's application sandbox on your device, and you can additionally protect your Document Vault with your device's biometric or screen-lock authentication. Because no storage system or device is 100% immune from physical loss or compromise, we recommend keeping your device OS updated, using a device lock screen, and saving periodic JSON backups in a safe location you control.
+
+---
+
+## 10. Changes to This Policy
+
+We may update this Privacy Policy as the App evolves or legal requirements change. Updates will be posted on this page with an updated **Last updated** date.
+
+---
+
+## 11. Contact Us
+
+If you have any questions about this Privacy Policy or how Revline handles privacy, please contact:
+
+- **Developer:** M. Uwais Baig
+- **Email:** support@revline.app
+- **Developer Website:** https://uwaisbaig.github.io/
+- **Privacy Policy URL:** https://uwaisbaig.github.io/revline-privacy/
